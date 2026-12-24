@@ -1,19 +1,36 @@
 import os
 import sqlite3
+import tempfile
 from datetime import datetime
 from flask import Flask, jsonify, render_template, request
 
 app = Flask(__name__)
 
-# Store the SQLite database in the same directory as app.py
+# Store SQLite alongside app.py locally, or in the writable temp directory on Vercel
+# (Note: Vercel's /tmp storage is ephemeral and resets on cold starts.)
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
-DB_PATH = os.path.join(BASE_DIR, "notes.db")
+if os.environ.get("VERCEL"):
+    DB_PATH = os.path.join(tempfile.gettempdir(), "notes.db")
+else:
+    DB_PATH = os.path.join(BASE_DIR, "notes.db")
+
+CREATE_TABLE_SQL = """
+    CREATE TABLE IF NOT EXISTS notes (
+        id INTEGER PRIMARY KEY AUTOINCREMENT,
+        text TEXT NOT NULL,
+        created_at TEXT NOT NULL
+    )
+"""
 
 
 def get_db_connection():
     """Open a connection to the SQLite database with dict-like row access."""
+    needs_init = not os.path.exists(DB_PATH)
     conn = sqlite3.connect(DB_PATH)
     conn.row_factory = sqlite3.Row
+    if needs_init:
+        conn.execute(CREATE_TABLE_SQL)
+        conn.commit()
     return conn
 
 
@@ -21,15 +38,7 @@ def init_db():
     """Create the notes table automatically if it does not already exist."""
     conn = get_db_connection()
     try:
-        conn.execute(
-            """
-            CREATE TABLE IF NOT EXISTS notes (
-                id INTEGER PRIMARY KEY AUTOINCREMENT,
-                text TEXT NOT NULL,
-                created_at TEXT NOT NULL
-            )
-            """
-        )
+        conn.execute(CREATE_TABLE_SQL)
         conn.commit()
     finally:
         conn.close()
