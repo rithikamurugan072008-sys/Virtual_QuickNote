@@ -1,0 +1,279 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Colorful illustrated desk with sticky notes, open notebook, fountain pen, coffee mug, and potted plant">
+  <defs>
+    <linearGradient id="deskBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFF5E8"/>
+      <stop offset="50%" stop-color="#FFF9F2"/>
+      <stop offset="100%" stop-color="#EAF7F4"/>
+    </linearGradient>
+    <radialGradient id="sunWash" cx="18%" cy="15%" r="65%">
+      <stop offset="0%" stop-color="#FFE1B8" stop-opacity="0.72"/>
+      <stop offset="60%" stop-color="#FFEED7" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#FFF8F1" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="mintWash" cx="88%" cy="82%" r="55%">
+      <stop offset="0%" stop-color="#B9EAE2" stop-opacity="0.58"/>
+      <stop offset="100%" stop-color="#B9EAE2" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="lavWash" cx="76%" cy="14%" r="42%">
+      <stop offset="0%" stop-color="#DDD0FA" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#DDD0FA" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="nbCover" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E9689"/>
+      <stop offset="100%" stop-color="#105E57"/>
+    </linearGradient>
+    <linearGradient id="pageLeft" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFDF9"/>
+      <stop offset="88%" stop-color="#FFFBF4"/>
+      <stop offset="100%" stop-color="#EAE1D6"/>
+    </linearGradient>
+    <linearGradient id="pageRight" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#E7DDD1"/>
+      <stop offset="10%" stop-color="#FFFBF4"/>
+      <stop offset="100%" stop-color="#FFFDF9"/>
+    </linearGradient>
+    <linearGradient id="noteMarigold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFE082"/>
+      <stop offset="100%" stop-color="#F6B93B"/>
+    </linearGradient>
+    <linearGradient id="noteCoral" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFACA0"/>
+      <stop offset="100%" stop-color="#EC705E"/>
+    </linearGradient>
+    <linearGradient id="noteSky" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#A8D5FF"/>
+      <stop offset="100%" stop-color="#5B9FE3"/>
+    </linearGradient>
+    <linearGradient id="noteLav" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#D4C6FA"/>
+      <stop offset="100%" stop-color="#9A80DE"/>
+    </linearGradient>
+    <linearGradient id="noteTeal" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#9CE6DB"/>
+      <stop offset="100%" stop-color="#2FA698"/>
+    </linearGradient>
+    <linearGradient id="penBody" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#F47D6A"/>
+      <stop offset="50%" stop-color="#D95745"/>
+      <stop offset="100%" stop-color="#A93C2E"/>
+    </linearGradient>
+    <linearGradient id="goldTrim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FCE39D"/>
+      <stop offset="50%" stop-color="#E8B041"/>
+      <stop offset="100%" stop-color="#B98119"/>
+    </linearGradient>
+    <linearGradient id="mugOuter" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F3E6DA"/>
+    </linearGradient>
+    <radialGradient id="coffee" cx="45%" cy="42%" r="55%">
+      <stop offset="0%" stop-color="#9A6242"/>
+      <stop offset="70%" stop-color="#6B3D26"/>
+      <stop offset="100%" stop-color="#4A2716"/>
+    </radialGradient>
+    <radialGradient id="potRim" cx="50%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#F39F82"/>
+      <stop offset="100%" stop-color="#C96148"/>
+    </radialGradient>
+    <linearGradient id="leafA" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#44B89B"/>
+      <stop offset="100%" stop-color="#176E62"/>
+    </linearGradient>
+    <linearGradient id="leafB" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6CD0B4"/>
+      <stop offset="100%" stop-color="#228A79"/>
+    </linearGradient>
+    <filter id="softShadow" x="-20%" y="-20%" width="145%" height="150%">
+      <feDropShadow dx="0" dy="10" stdDeviation="10" flood-color="#3E2B3A" flood-opacity="0.14"/>
+    </filter>
+    <filter id="cardShadow" x="-20%" y="-20%" width="145%" height="150%">
+      <feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#3E2B3A" flood-opacity="0.15"/>
+    </filter>
+    <pattern id="dotGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="12" cy="12" r="1.2" fill="#D5BFA9" fill-opacity="0.45"/>
+    </pattern>
+  </defs>
+
+  <!-- Background washes & subtle grid -->
+  <rect width="800" height="500" fill="url(#deskBg)"/>
+  <rect width="800" height="500" fill="url(#sunWash)"/>
+  <rect width="800" height="500" fill="url(#mintWash)"/>
+  <rect width="800" height="500" fill="url(#lavWash)"/>
+  <rect width="800" height="500" fill="url(#dotGrid)"/>
+
+  <!-- Decorative background blobs -->
+  <path d="M-20,380 C65,305 165,345 190,425 C215,495 140,520 -20,520 Z" fill="#FDE0D6" opacity="0.65"/>
+  <path d="M610,-20 C675,65 765,40 825,115 L825,-20 Z" fill="#E6DEFA" opacity="0.7"/>
+  <circle cx="145" cy="95" r="46" fill="#FFE7A6" opacity="0.45"/>
+
+  <!-- Lavender sticky note (top right) -->
+  <g transform="translate(555 52) rotate(9)" filter="url(#cardShadow)">
+    <rect x="0" y="0" width="128" height="118" rx="6" fill="url(#noteLav)"/>
+    <rect x="38" y="-12" width="52" height="22" rx="3" fill="#FFF7E2" opacity="0.82" transform="rotate(-4 64 0)"/>
+    <rect x="18" y="28" width="76" height="6" rx="3" fill="#FFFFFF" opacity="0.68"/>
+    <rect x="18" y="44" width="90" height="6" rx="3" fill="#FFFFFF" opacity="0.54"/>
+    <rect x="18" y="60" width="58" height="6" rx="3" fill="#FFFFFF" opacity="0.54"/>
+    <circle cx="102" cy="94" r="9" fill="#FFFFFF" opacity="0.4"/>
+  </g>
+
+  <!-- Sky sticky note (bottom left) -->
+  <g transform="translate(56 290) rotate(-11)" filter="url(#cardShadow)">
+    <rect x="0" y="0" width="136" height="126" rx="6" fill="url(#noteSky)"/>
+    <rect x="44" y="-10" width="50" height="20" rx="3" fill="#FFE082" opacity="0.85" transform="rotate(3 69 0)"/>
+    <rect x="20" y="30" width="84" height="6" rx="3" fill="#FFFFFF" opacity="0.72"/>
+    <rect x="20" y="46" width="96" height="6" rx="3" fill="#FFFFFF" opacity="0.56"/>
+    <rect x="20" y="62" width="66" height="6" rx="3" fill="#FFFFFF" opacity="0.56"/>
+    <path d="M22,94 L32,102 L48,84" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" opacity="0.85"/>
+    <rect x="58" y="92" width="54" height="6" rx="3" fill="#FFFFFF" opacity="0.6"/>
+  </g>
+
+  <!-- Open notebook (center focal piece) -->
+  <g transform="translate(182 110) rotate(-4)" filter="url(#softShadow)">
+    <!-- Colored side index tabs -->
+    <rect x="378" y="36" width="22" height="36" rx="5" fill="#EC705E"/>
+    <rect x="378" y="82" width="22" height="36" rx="5" fill="#F2B138"/>
+    <rect x="378" y="128" width="22" height="36" rx="5" fill="#5B9FE3"/>
+    <rect x="378" y="174" width="22" height="36" rx="5" fill="#9A80DE"/>
+    <rect x="378" y="220" width="22" height="36" rx="5" fill="#E06C96"/>
+
+    <!-- Cover -->
+    <rect x="0" y="0" width="388" height="292" rx="18" fill="url(#nbCover)"/>
+    <!-- Ribbon bookmark hanging below -->
+    <path d="M180,278 L180,334 L192,322 L204,334 L204,278 Z" fill="#EC705E"/>
+    <!-- Left page -->
+    <rect x="14" y="12" width="180" height="268" rx="8" fill="url(#pageLeft)"/>
+    <!-- Right page -->
+    <rect x="194" y="12" width="180" height="268" rx="8" fill="url(#pageRight)"/>
+    <!-- Center crease -->
+    <rect x="192" y="12" width="4" height="268" fill="#D5C8BA" opacity="0.6"/>
+
+    <!-- Left page colorful miniature notes & lines -->
+    <rect x="34" y="38" width="54" height="10" rx="5" fill="#1B8A7E" opacity="0.85"/>
+    <rect x="34" y="62" width="132" height="6" rx="3" fill="#DDD2C6"/>
+    <rect x="34" y="80" width="118" height="6" rx="3" fill="#E4DAD0"/>
+    <rect x="34" y="98" width="136" height="6" rx="3" fill="#E4DAD0"/>
+    <rect x="34" y="116" width="96" height="6" rx="3" fill="#E4DAD0"/>
+    <!-- Mini color bar swatch doodle -->
+    <rect x="34" y="144" width="138" height="44" rx="8" fill="#FFF0E9"/>
+    <circle cx="54" cy="166" r="10" fill="#EC705E"/>
+    <rect x="74" y="158" width="78" height="6" rx="3" fill="#F2B138" opacity="0.85"/>
+    <rect x="74" y="170" width="52" height="5" rx="2.5" fill="#EC705E" opacity="0.55"/>
+    <!-- Second mini swatch doodle -->
+    <rect x="34" y="200" width="138" height="44" rx="8" fill="#EAF7F4"/>
+    <circle cx="54" cy="222" r="10" fill="#1B8A7E"/>
+    <rect x="74" y="214" width="70" height="6" rx="3" fill="#1B8A7E" opacity="0.72"/>
+    <rect x="74" y="226" width="56" height="5" rx="2.5" fill="#5B9FE3" opacity="0.6"/>
+
+    <!-- Right page ruled lines & botanical sketch -->
+    <rect x="218" y="38" width="76" height="10" rx="5" fill="#EC705E" opacity="0.88"/>
+    <rect x="218" y="64" width="130" height="6" rx="3" fill="#E4DAD0"/>
+    <rect x="218" y="82" width="108" height="6" rx="3" fill="#E4DAD0"/>
+    <rect x="218" y="100" width="124" height="6" rx="3" fill="#E4DAD0"/>
+    <!-- Abstract rainbow wave doodle -->
+    <path d="M218,148 Q242,126 266,148 T314,148 T348,142" fill="none" stroke="#9A80DE" stroke-width="5" stroke-linecap="round" opacity="0.8"/>
+    <path d="M218,166 Q242,144 266,166 T314,166 T348,160" fill="none" stroke="#F2B138" stroke-width="5" stroke-linecap="round" opacity="0.85"/>
+    <path d="M218,184 Q242,162 266,184 T314,184 T348,178" fill="none" stroke="#2FA698" stroke-width="5" stroke-linecap="round" opacity="0.85"/>
+    <!-- Palette dots -->
+    <circle cx="228" cy="226" r="9" fill="#1B8A7E"/>
+    <circle cx="254" cy="226" r="9" fill="#EC705E"/>
+    <circle cx="280" cy="226" r="9" fill="#F2B138"/>
+    <circle cx="306" cy="226" r="9" fill="#5B9FE3"/>
+    <circle cx="332" cy="226" r="9" fill="#9A80DE"/>
+  </g>
+
+  <!-- Marigold sticky note (top left overlapping slightly) -->
+  <g transform="translate(88 78) rotate(-8)" filter="url(#cardShadow)">
+    <rect x="0" y="0" width="124" height="122" rx="6" fill="url(#noteMarigold)"/>
+    <path d="M0,104 Q16,112 34,122 L0,122 Z" fill="#D99818" opacity="0.45"/>
+    <circle cx="62" cy="14" r="7" fill="#D95745"/>
+    <circle cx="60" cy="12" r="2.5" fill="#FFC5BA"/>
+    <rect x="20" y="38" width="84" height="7" rx="3.5" fill="#FFFFFF" opacity="0.78"/>
+    <rect x="20" y="56" width="70" height="6" rx="3" fill="#FFFFFF" opacity="0.62"/>
+    <rect x="20" y="72" width="80" height="6" rx="3" fill="#FFFFFF" opacity="0.62"/>
+    <rect x="20" y="92" width="44" height="10" rx="5" fill="#147A70" opacity="0.45"/>
+  </g>
+
+  <!-- Coral sticky note (bottom right overlapping notebook corner) -->
+  <g transform="translate(500 286) rotate(7)" filter="url(#cardShadow)">
+    <rect x="0" y="0" width="132" height="124" rx="6" fill="url(#noteCoral)"/>
+    <rect x="42" y="-11" width="48" height="22" rx="3" fill="#9CE6DB" opacity="0.82" transform="rotate(-3 66 0)"/>
+    <path d="M36,44 C36,36 47,36 47,44 C47,36 58,36 58,44 C58,54 47,62 47,62 C47,62 36,54 36,44 Z" fill="#FFFFFF" opacity="0.82"/>
+    <rect x="68" y="42" width="44" height="6" rx="3" fill="#FFFFFF" opacity="0.75"/>
+    <rect x="24" y="76" width="86" height="6" rx="3" fill="#FFFFFF" opacity="0.62"/>
+    <rect x="24" y="92" width="60" height="6" rx="3" fill="#FFFFFF" opacity="0.62"/>
+  </g>
+
+  <!-- Mint Teal mini sticky note -->
+  <g transform="translate(332 372) rotate(-6)" filter="url(#cardShadow)">
+    <rect x="0" y="0" width="96" height="82" rx="6" fill="url(#noteTeal)"/>
+    <rect x="16" y="22" width="64" height="6" rx="3" fill="#FFFFFF" opacity="0.78"/>
+    <rect x="16" y="38" width="52" height="6" rx="3" fill="#FFFFFF" opacity="0.6"/>
+    <circle cx="72" cy="60" r="7" fill="#FFE082"/>
+  </g>
+
+  <!-- Fountain Pen lying diagonally across right side of notebook -->
+  <g transform="translate(468 232) rotate(-38)" filter="url(#cardShadow)">
+    <!-- Barrel -->
+    <rect x="0" y="-11" width="168" height="22" rx="11" fill="url(#penBody)"/>
+    <!-- Gold band -->
+    <rect x="18" y="-11.5" width="10" height="23" rx="2" fill="url(#goldTrim)"/>
+    <rect x="128" y="-11.5" width="8" height="23" rx="2" fill="url(#goldTrim)"/>
+    <!-- Clip -->
+    <rect x="124" y="-16" width="40" height="5" rx="2.5" fill="url(#goldTrim)"/>
+    <!-- Nib -->
+    <path d="M0,-8 L-34,0 L0,8 Z" fill="url(#goldTrim)"/>
+    <line x1="-32" y1="0" x2="-12" y2="0" stroke="#7A4E0B" stroke-width="1.8" stroke-linecap="round"/>
+    <circle cx="-11" cy="0" r="2.2" fill="#7A4E0B"/>
+    <!-- Highlight -->
+    <rect x="34" y="-7" width="88" height="4" rx="2" fill="#FFFFFF" opacity="0.35"/>
+  </g>
+
+  <!-- Coffee mug (top center-right) -->
+  <g transform="translate(658 212)" filter="url(#softShadow)">
+    <!-- Handle -->
+    <path d="M50,-14 C78,-14 78,18 50,18" fill="none" stroke="#FFFFFF" stroke-width="12" stroke-linecap="round"/>
+    <path d="M50,-14 C78,-14 78,18 50,18" fill="none" stroke="#EEDFD1" stroke-width="2" stroke-linecap="round"/>
+    <!-- Outer mug -->
+    <circle cx="0" cy="0" r="56" fill="url(#mugOuter)"/>
+    <!-- Subtle inner teal glaze rim -->
+    <circle cx="0" cy="0" r="48" fill="#1B8A7E" opacity="0.22"/>
+    <circle cx="0" cy="0" r="44" fill="url(#coffee)"/>
+    <!-- Latte heart -->
+    <path d="M0,18 C-14,7 -26,-5 -15,-17 C-7,-24 0,-14 0,-14 C0,-14 7,-24 15,-17 C26,-5 14,7 0,18 Z" fill="#FBEADB" opacity="0.92"/>
+    <circle cx="-18" cy="14" r="3" fill="#FBEADB" opacity="0.6"/>
+  </g>
+
+  <!-- Small potted plant (top edge right-ish / bottom edge) -->
+  <g transform="translate(718 408)" filter="url(#softShadow)">
+    <!-- Soil & rim -->
+    <circle cx="0" cy="0" r="42" fill="url(#potRim)"/>
+    <circle cx="0" cy="0" r="34" fill="#6D4B3B"/>
+    <!-- Layered leaves -->
+    <path d="M0,-2 C-18,-28 -48,-36 -56,-14 C-40,2 -18,12 0,-2 Z" fill="url(#leafA)"/>
+    <path d="M0,-2 C-14,-34 -2,-66 20,-58 C24,-36 14,-12 0,-2 Z" fill="url(#leafB)"/>
+    <path d="M0,-2 C22,-30 56,-28 60,-4 C40,12 18,12 0,-2 Z" fill="url(#leafA)"/>
+    <path d="M0,-2 C18,16 32,48 12,56 C-4,40 -10,18 0,-2 Z" fill="url(#leafB)"/>
+    <path d="M0,-2 C-24,14 -52,32 -42,50 C-22,42 -6,22 0,-2 Z" fill="url(#leafA)"/>
+    <!-- Leaf veins -->
+    <path d="M0,-2 L-40,-12 M0,-2 L12,-42 M0,-2 L42,-4 M0,-2 L10,38 M0,-2 L-28,34" stroke="#C6F5EA" stroke-width="1.8" stroke-linecap="round" opacity="0.55"/>
+  </g>
+
+  <!-- Playful sparkles & confetti shapes -->
+  <g>
+    <!-- 4-point marigold star -->
+    <path d="M472,62 L477,77 L492,82 L477,87 L472,102 L467,87 L452,82 L467,77 Z" fill="#F2B138"/>
+    <!-- 4-point coral star -->
+    <path d="M168,266 L172,276 L182,280 L172,284 L168,294 L164,284 L154,280 L164,276 Z" fill="#EC705E"/>
+    <!-- 4-point lavender star -->
+    <path d="M620,164 L623,172 L631,175 L623,178 L620,186 L617,178 L609,175 L617,172 Z" fill="#8E74D2"/>
+    <!-- Confetti dots & pills -->
+    <circle cx="288" cy="54" r="6" fill="#4A90D9" opacity="0.75"/>
+    <circle cx="318" cy="70" r="4" fill="#E06C96" opacity="0.8"/>
+    <circle cx="468" cy="442" r="6" fill="#EC705E" opacity="0.7"/>
+    <circle cx="242" cy="446" r="5" fill="#F2B138" opacity="0.85"/>
+    <rect x="356" y="42" width="18" height="7" rx="3.5" fill="#2FA698" opacity="0.75" transform="rotate(24 365 45)"/>
+    <rect x="738" y="130" width="18" height="7" rx="3.5" fill="#F2B138" opacity="0.8" transform="rotate(-32 747 133)"/>
+    <rect x="52" y="218" width="16" height="6" rx="3" fill="#9A80DE" opacity="0.72" transform="rotate(42 60 221)"/>
+    <rect x="614" y="440" width="16" height="6" rx="3" fill="#4A90D9" opacity="0.75" transform="rotate(-22 622 443)"/>
+  </g>
+</svg>

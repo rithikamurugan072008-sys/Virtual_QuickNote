@@ -6,7 +6,8 @@ Write a note, click **Save Note**, and view all saved notes immediately without 
 
 ## Features
 
-- Single-page interface with clean, responsive card-style design
+- Single-page interface with a colourful, responsive card-style design and custom SVG illustrations
+- Interactive 6-colour swatch picker (`teal`, `coral`, `marigold`, `sky`, `lavender`, `rose`) for saved notes
 - Instant saving and dynamic updates using the JavaScript Fetch API (no page reloads)
 - Server-side validation that trims whitespace and rejects empty notes with HTTP `400`
 - Persistent SQLite storage with automatic database and table creation on startup
@@ -36,7 +37,8 @@ quick-note-app/
 │
 └── static/
     ├── style.css       # Styling and responsive layout
-    └── script.js       # Fetch API communication and dynamic UI updates
+    ├── script.js       # Fetch API communication and dynamic UI updates
+    └── images/         # Custom SVG illustrations (hero, icon, banner, empty state)
 ```
 
 ## Getting Started
@@ -119,9 +121,12 @@ Validate and save a new note. Leading and trailing whitespace is trimmed on the 
 
 ```json
 {
-  "text": "My first note"
+  "text": "My first note",
+  "color": "coral"
 }
 ```
+
+(`color` is optional and defaults to `teal`. Supported values: `teal`, `coral`, `marigold`, `sky`, `lavender`, `rose`.)
 
 **Example Success Response (`201 Created`):**
 
@@ -129,6 +134,7 @@ Validate and save a new note. Leading and trailing whitespace is trimmed on the 
 {
   "id": 1,
   "text": "My first note",
+  "color": "coral",
   "created_at": "2026-12-22 10:30:00"
 }
 ```
@@ -149,6 +155,7 @@ Notes are stored in `notes.db` inside the project folder using the following sch
 CREATE TABLE IF NOT EXISTS notes (
     id INTEGER PRIMARY KEY AUTOINCREMENT,
     text TEXT NOT NULL,
+    color TEXT NOT NULL DEFAULT 'teal',
     created_at TEXT NOT NULL
 );
 ```

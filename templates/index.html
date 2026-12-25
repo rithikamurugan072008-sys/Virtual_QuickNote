@@ -1,57 +1,98 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fff6ec">
   <title>Quick Note</title>
-  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}" />
+  <link rel="icon" type="image/svg+xml" href="{{ url_for('static', filename='images/brand-icon.svg') }}">
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+  <script src="{{ url_for('static', filename='script.js') }}" defer></script>
 </head>
-<body>
-  <main class="app-container">
-    <header class="app-header">
-      <h1>Quick Note</h1>
-      <p class="subtitle">Write a quick thought and save it permanently.</p>
+<body data-empty-image="{{ url_for('static', filename='images/empty-notes.svg') }}">
+  <div class="ambient-glow ambient-glow--coral" aria-hidden="true"></div>
+  <div class="ambient-glow ambient-glow--teal" aria-hidden="true"></div>
+  <div class="ambient-glow ambient-glow--lavender" aria-hidden="true"></div>
+
+  <main class="app-shell">
+    <header class="hero-card">
+      <div class="hero-content">
+        <div class="page-header">
+          <div class="brand-mark">
+            <img src="{{ url_for('static', filename='images/brand-icon.svg') }}" alt="Quick Note icon" width="56" height="56">
+          </div>
+          <div>
+            <p class="eyebrow">A bright place for the passing thought</p>
+            <h1>Quick Note</h1>
+          </div>
+        </div>
+        <p class="hero-subtitle">Capture thoughts, reminders, and sparks of inspiration in vibrant colour.</p>
+      </div>
+      <div class="hero-media">
+        <img
+          class="hero-image"
+          src="{{ url_for('static', filename='images/hero-banner.svg') }}"
+          alt="Illustrated desk with colorful sticky notes, an open notebook, a fountain pen, a coffee mug, and a potted plant"
+        >
+      </div>
     </header>
 
-    <section class="card note-form-card" aria-label="Create a new note">
-      <form id="note-form" novalidate>
-        <label for="note-input" class="form-label">New Note</label>
-        <textarea
-          id="note-input"
-          name="text"
-          rows="4"
-          placeholder="Type your note here..."
-        ></textarea>
-
-        <div class="form-actions">
-          <button type="submit" id="save-btn">Save Note</button>
-        </div>
-      </form>
-
-      <div
-        id="status-message"
-        class="status-message"
-        role="status"
-        aria-live="polite"
-        hidden
-      ></div>
-    </section>
-
-    <section class="notes-section" aria-labelledby="saved-notes-heading">
-      <div class="section-header">
-        <h2 id="saved-notes-heading">Saved Notes</h2>
-        <span id="notes-count" class="notes-count" aria-live="polite"></span>
+    <section class="composer" data-selected-color="teal" aria-labelledby="composer-title">
+      <div class="composer-banner" aria-hidden="true">
+        <img src="{{ url_for('static', filename='images/composer-accent.svg') }}" alt="">
       </div>
-
-      <p id="loading-message" class="info-message">Loading notes...</p>
-      <p id="empty-message" class="info-message" hidden>
-        No notes yet. Write your first note above!
-      </p>
-
-      <div id="notes-list" class="notes-list"></div>
+      <div class="composer-body">
+        <div class="section-heading">
+          <span class="section-index section-index--coral">01</span>
+          <h2 id="composer-title">Write something down</h2>
+        </div>
+        <form id="note-form">
+          <label class="visually-hidden" for="note-input">Your note</label>
+          <textarea id="note-input" name="text" placeholder="A thought, a reminder, a small idea..." rows="5" required></textarea>
+          <div class="composer-footer">
+            <div class="picker-and-status">
+              <div class="color-picker" role="radiogroup" aria-label="Note colour">
+                <span class="color-picker-label">Colour</span>
+                <button class="swatch swatch--teal" type="button" role="radio" aria-checked="true" aria-label="Teal" title="Teal" data-color="teal"></button>
+                <button class="swatch swatch--coral" type="button" role="radio" aria-checked="false" aria-label="Coral" title="Coral" data-color="coral"></button>
+                <button class="swatch swatch--marigold" type="button" role="radio" aria-checked="false" aria-label="Marigold" title="Marigold" data-color="marigold"></button>
+                <button class="swatch swatch--sky" type="button" role="radio" aria-checked="false" aria-label="Sky" title="Sky" data-color="sky"></button>
+                <button class="swatch swatch--lavender" type="button" role="radio" aria-checked="false" aria-label="Lavender" title="Lavender" data-color="lavender"></button>
+                <button class="swatch swatch--rose" type="button" role="radio" aria-checked="false" aria-label="Rose" title="Rose" data-color="rose"></button>
+              </div>
+              <p id="form-message" class="message" role="status" aria-live="polite"></p>
+            </div>
+            <button id="save-button" class="save-button" type="submit">
+              <span>Save Note</span>
+              <span class="button-arrow" aria-hidden="true">&#8599;</span>
+            </button>
+          </div>
+        </form>
+      </div>
     </section>
-  </main>
 
-  <script src="{{ url_for('static', filename='script.js') }}"></script>
+    <section class="notes-section" aria-labelledby="notes-title">
+      <div class="section-heading notes-heading">
+        <span class="section-index section-index--teal">02</span>
+        <h2 id="notes-title">Saved Notes</h2>
+        <span id="note-count" class="note-count" aria-live="polite"></span>
+      </div>
+      <div id="notes-list" class="notes-list" aria-live="polite" aria-busy="true">
+        <p class="loading-message">Gathering your notes...</p>
+      </div>
+    </section>
+
+    <footer class="page-footer">
+      <span class="footer-dots" aria-hidden="true">
+        <span class="dot dot--teal"></span>
+        <span class="dot dot--coral"></span>
+        <span class="dot dot--marigold"></span>
+        <span class="dot dot--sky"></span>
+        <span class="dot dot--lavender"></span>
+        <span class="dot dot--rose"></span>
+      </span>
+      <p>Saved on this device, ready when you are.</p>
+    </footer>
+  </main>
 </body>
 </html>

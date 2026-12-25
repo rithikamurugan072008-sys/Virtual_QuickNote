@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320" width="480" height="320" role="img" aria-label="Open colorful notebook with floating paper airplanes and sparkles">
+  <defs>
+    <radialGradient id="halo" cx="50%" cy="54%" r="44%">
+      <stop offset="0%" stop-color="#FFE6C2" stop-opacity="0.72"/>
+      <stop offset="55%" stop-color="#E7F6F3" stop-opacity="0.48"/>
+      <stop offset="100%" stop-color="#FFF8F1" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="cover" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E9689"/>
+      <stop offset="100%" stop-color="#11665E"/>
+    </linearGradient>
+    <linearGradient id="planeCoral" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF9B8C"/>
+      <stop offset="100%" stop-color="#E05C49"/>
+    </linearGradient>
+    <linearGradient id="planeSky" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#94C9FF"/>
+      <stop offset="100%" stop-color="#3E82CE"/>
+    </linearGradient>
+    <filter id="drop" x="-20%" y="-20%" width="145%" height="150%">
+      <feDropShadow dx="0" dy="10" stdDeviation="10" flood-color="#4A3846" flood-opacity="0.12"/>
+    </filter>
+  </defs>
+
+  <!-- Soft background halo (transparent edges blend cleanly on cream card) -->
+  <ellipse cx="240" cy="176" rx="205" ry="125" fill="url(#halo)"/>
+
+  <!-- Lavender cloud puffs -->
+  <g fill="#EAE2FB" opacity="0.88">
+    <ellipse cx="110" cy="112" rx="42" ry="18"/>
+    <circle cx="94" cy="100" r="18"/>
+    <circle cx="122" cy="96" r="22"/>
+  </g>
+  <g fill="#DDF3EF" opacity="0.9">
+    <ellipse cx="378" cy="216" rx="40" ry="16"/>
+    <circle cx="364" cy="204" r="16"/>
+    <circle cx="390" cy="202" r="18"/>
+  </g>
+
+  <!-- Botanical leaves -->
+  <g transform="translate(128 242)">
+    <path d="M0,0 C-22,-18 -38,-48 -20,-62 C-4,-48 6,-22 0,0 Z" fill="#68C8B2" opacity="0.85"/>
+    <path d="M0,0 C-32,-4 -56,-14 -56,-34 C-34,-34 -14,-20 0,0 Z" fill="#2A9484" opacity="0.82"/>
+  </g>
+  <g transform="translate(348 118)">
+    <path d="M0,0 C18,-22 46,-36 58,-18 C44,0 20,8 0,0 Z" fill="#68C8B2" opacity="0.82"/>
+    <path d="M0,0 C10,-28 20,-52 40,-50 C38,-28 24,-10 0,0 Z" fill="#2A9484" opacity="0.72"/>
+  </g>
+
+  <!-- Dashed flight trails -->
+  <path d="M180,148 C132,126 106,82 78,66" fill="none" stroke="#EC705E" stroke-width="2.6" stroke-dasharray="6 7" stroke-linecap="round" opacity="0.65"/>
+  <path d="M300,142 C348,118 378,78 408,58" fill="none" stroke="#4A90D9" stroke-width="2.6" stroke-dasharray="6 7" stroke-linecap="round" opacity="0.65"/>
+
+  <!-- Coral paper airplane (top left) -->
+  <g transform="translate(76 62) rotate(-18)" filter="url(#drop)">
+    <polygon points="0,0 -34,12 -18,22" fill="url(#planeCoral)"/>
+    <polygon points="0,0 -18,22 -14,34" fill="#BA4332"/>
+    <polygon points="0,0 -14,34 -8,20" fill="#F69F91"/>
+    <polygon points="0,0 -8,20 12,18" fill="#FFACA0"/>
+  </g>
+
+  <!-- Sky blue paper airplane (top right) -->
+  <g transform="translate(414 54) rotate(12)" filter="url(#drop)">
+    <polygon points="0,0 -42,6 -24,20" fill="url(#planeSky)"/>
+    <polygon points="0,0 -24,20 -20,34" fill="#255A97"/>
+    <polygon points="0,0 -20,34 -12,18" fill="#82BCFA"/>
+    <polygon points="0,0 -12,18 6,22" fill="#A9D3FF"/>
+  </g>
+
+  <!-- Ground shadow under floating notebook -->
+  <ellipse cx="240" cy="264" rx="108" ry="14" fill="#4E3B4B" opacity="0.1"/>
+
+  <!-- Open floating notebook -->
+  <g transform="translate(142 126) rotate(-3)" filter="url(#drop)">
+    <!-- Side rainbow tabs -->
+    <rect x="190" y="20" width="14" height="22" rx="4" fill="#EC705E"/>
+    <rect x="190" y="47" width="14" height="22" rx="4" fill="#F2B138"/>
+    <rect x="190" y="74" width="14" height="22" rx="4" fill="#9A80DE"/>
+
+    <!-- Cover -->
+    <rect x="0" y="0" width="198" height="126" rx="12" fill="url(#cover)"/>
+    <!-- Bookmark ribbon -->
+    <path d="M92,118 L92,148 L99,140 L106,148 L106,118 Z" fill="#EC705E"/>
+    <!-- Left page -->
+    <path d="M10,8 L98,8 L98,116 L10,116 C6,116 6,112 6,112 L6,12 C6,12 6,8 10,8 Z" fill="#FFFDF9"/>
+    <!-- Right page -->
+    <path d="M98,8 L188,8 C192,8 192,12 192,12 L192,112 C192,112 192,116 188,116 L98,116 Z" fill="#FFF8EF"/>
+    <!-- Spine shadow -->
+    <rect x="96" y="8" width="4" height="108" fill="#DDD0C2" opacity="0.7"/>
+
+    <!-- Subtle inviting lines -->
+    <rect x="22" y="28" width="48" height="5" rx="2.5" fill="#1B8A7E" opacity="0.35"/>
+    <rect x="22" y="44" width="60" height="4" rx="2" fill="#E7DBCE"/>
+    <rect x="22" y="58" width="52" height="4" rx="2" fill="#E7DBCE"/>
+    <rect x="22" y="72" width="58" height="4" rx="2" fill="#E7DBCE"/>
+
+    <!-- Color spark circles on right page -->
+    <circle cx="122" cy="40" r="8" fill="#FFE082"/>
+    <circle cx="144" cy="40" r="8" fill="#FFACA0"/>
+    <circle cx="166" cy="40" r="8" fill="#9CE6DB"/>
+    <rect x="114" y="62" width="60" height="4" rx="2" fill="#E7DBCE"/>
+    <rect x="114" y="76" width="46" height="4" rx="2" fill="#E7DBCE"/>
+    <!-- Tiny coral heart -->
+    <path d="M138,94 C138,89 144,89 144,94 C144,89 150,89 150,94 C150,100 144,104 144,104 C144,104 138,100 138,94 Z" fill="#EC705E" opacity="0.7"/>
+  </g>
+
+  <!-- Sparkles -->
+  <path d="M236,54 L240,66 L252,70 L240,74 L236,86 L232,74 L220,70 L232,66 Z" fill="#F2B138"/>
+  <path d="M150,74 L153,82 L161,85 L153,88 L150,96 L147,88 L139,85 L147,82 Z" fill="#8E74D2"/>
+  <path d="M324,84 L327,92 L335,95 L327,98 L324,106 L321,98 L313,95 L321,92 Z" fill="#EC705E"/>
+  <circle cx="288" cy="60" r="5" fill="#4A90D9" opacity="0.78"/>
+  <circle cx="192" cy="88" r="4" fill="#E06C96" opacity="0.78"/>
+  <circle cx="332" cy="184" r="5" fill="#F2B138" opacity="0.82"/>
+</svg>

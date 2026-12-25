@@ -6,6 +6,9 @@ from flask import Flask, jsonify, render_template, request
 
 app = Flask(__name__)
 
+ALLOWED_COLORS = ("teal", "coral", "marigold", "sky", "lavender", "rose")
+DEFAULT_COLOR = "teal"
+
 # Store SQLite alongside app.py locally, or in the writable temp directory on Vercel
 # (Note: Vercel's /tmp storage is ephemeral and resets on cold starts.)
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
@@ -18,9 +21,30 @@ CREATE_TABLE_SQL = """
     CREATE TABLE IF NOT EXISTS notes (
         id INTEGER PRIMARY KEY AUTOINCREMENT,
         text TEXT NOT NULL,
+        color TEXT NOT NULL DEFAULT 'teal',
         created_at TEXT NOT NULL
     )
 """
+
+
+def _ensure_schema(conn):
+    """Ensure the notes table and color column exist."""
+    conn.execute(CREATE_TABLE_SQL)
+    columns = {
+        row["name"] for row in conn.execute("PRAGMA table_info(notes)").fetchall()
+    }
+    if "color" not in columns:
+        conn.execute(
+            "ALTER TABLE notes ADD COLUMN color TEXT NOT NULL DEFAULT 'teal'"
+        )
+    conn.commit()
+
+
+def normalize_color(value):
+    """Return a validated note colour name, falling back to the default."""
+    if isinstance(value, str) and value in ALLOWED_COLORS:
+        return value
+    return DEFAULT_COLOR
 
 
 def get_db_connection():
@@ -29,17 +53,15 @@ def get_db_connection():
     conn = sqlite3.connect(DB_PATH)
     conn.row_factory = sqlite3.Row
     if needs_init:
-        conn.execute(CREATE_TABLE_SQL)
-        conn.commit()
+        _ensure_schema(conn)
     return conn
 
 
 def init_db():
-    """Create the notes table automatically if it does not already exist."""
+    """Create or migrate the notes table automatically if needed."""
     conn = get_db_connection()
     try:
-        conn.execute(CREATE_TABLE_SQL)
-        conn.commit()
+        _ensure_schema(conn)
     finally:
         conn.close()
 
@@ -61,13 +83,14 @@ def get_notes():
     try:
         conn = get_db_connection()
         rows = conn.execute(
-            "SELECT id, text, created_at FROM notes ORDER BY created_at DESC, id DESC"
+            "SELECT id, text, color, created_at FROM notes ORDER BY created_at DESC, id DESC"
         ).fetchall()
 
         notes = [
             {
                 "id": row["id"],
                 "text": row["text"],
+                "color": normalize_color(row["color"]),
                 "created_at": row["created_at"],
             }
             for row in rows
@@ -100,13 +123,14 @@ def save_note():
             400,
         )
 
+    color = normalize_color(data.get("color"))
     created_at = datetime.now().strftime("%Y-%m-%d %H:%M:%S")
     conn = None
     try:
         conn = get_db_connection()
         cursor = conn.execute(
-            "INSERT INTO notes (text, created_at) VALUES (?, ?)",
-            (note_text, created_at),
+            "INSERT INTO notes (text, color, created_at) VALUES (?, ?, ?)",
+            (note_text, color, created_at),
         )
         conn.commit()
         note_id = cursor.lastrowid
@@ -114,6 +138,7 @@ def save_note():
         saved_note = {
             "id": note_id,
             "text": note_text,
+            "color": color,
             "created_at": created_at,
         }
         return jsonify(saved_note), 201

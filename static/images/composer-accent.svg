@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" width="1200" height="120" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+  <defs>
+    <linearGradient id="paperBase" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFF2E6"/>
+      <stop offset="35%" stop-color="#FFF9F0"/>
+      <stop offset="68%" stop-color="#EAF8F5"/>
+      <stop offset="100%" stop-color="#F2ECFC"/>
+    </linearGradient>
+    <linearGradient id="waveTeal" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#147A70"/>
+      <stop offset="50%" stop-color="#2FA698"/>
+      <stop offset="100%" stop-color="#569CE2"/>
+    </linearGradient>
+    <linearGradient id="waveCoral" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#EC705E"/>
+      <stop offset="55%" stop-color="#F4B942"/>
+      <stop offset="100%" stop-color="#E06C96"/>
+    </linearGradient>
+    <linearGradient id="waveLav" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#957AD8"/>
+      <stop offset="50%" stop-color="#569CE2"/>
+      <stop offset="100%" stop-color="#2FA698"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="120" fill="url(#paperBase)"/>
+
+  <!-- Layered organic gouache ribbons -->
+  <path d="M-20,92 C140,12 310,118 520,56 C730,-6 900,112 1220,30 L1220,140 L-20,140 Z" fill="url(#waveTeal)" opacity="0.32"/>
+  <path d="M-20,38 C180,108 360,-18 600,66 C820,136 990,-10 1220,76 L1220,-20 L-20,-20 Z" fill="url(#waveCoral)" opacity="0.38"/>
+  <path d="M-20,78 C210,18 390,112 640,42 C870,-22 1040,98 1220,48 L1220,140 L-20,140 Z" fill="url(#waveLav)" opacity="0.34"/>
+  <path d="M-20,102 C170,66 360,126 590,82 C810,40 990,116 1220,74 L1220,140 L-20,140 Z" fill="url(#waveTeal)" opacity="0.46"/>
+
+  <!-- Subtle flowing ink highlight strokes -->
+  <path d="M0,56 C220,94 420,18 660,64 C880,106 1040,34 1200,58" fill="none" stroke="#FFFFFF" stroke-width="2.5" opacity="0.65"/>
+  <path d="M0,84 C240,42 480,102 740,56 C960,18 1090,82 1200,66" fill="none" stroke="#FFFFFF" stroke-width="1.8" opacity="0.45"/>
+
+  <!-- Delicate gold & pastel flecks -->
+  <circle cx="118" cy="34" r="5" fill="#F4B942" opacity="0.85"/>
+  <circle cx="142" cy="48" r="2.5" fill="#FFFFFF" opacity="0.85"/>
+  <circle cx="318" cy="78" r="6" fill="#EC705E" opacity="0.72"/>
+  <circle cx="468" cy="28" r="4" fill="#147A70" opacity="0.65"/>
+  <circle cx="622" cy="86" r="5" fill="#F4B942" opacity="0.82"/>
+  <circle cx="776" cy="36" r="6" fill="#E06C96" opacity="0.68"/>
+  <circle cx="932" cy="74" r="4.5" fill="#FFFFFF" opacity="0.8"/>
+  <circle cx="1064" cy="32" r="5.5" fill="#147A70" opacity="0.65"/>
+  <circle cx="1138" cy="82" r="4" fill="#F4B942" opacity="0.85"/>
+  <path d="M542,40 L545,48 L553,51 L545,54 L542,62 L539,54 L531,51 L539,48 Z" fill="#F4B942"/>
+  <path d="M862,56 L865,63 L872,66 L865,69 L862,76 L859,69 L852,66 L859,63 Z" fill="#FFFFFF" opacity="0.88"/>
+  <path d="M236,68 L238.5,74 L244.5,76.5 L238.5,79 L236,85 L233.5,79 L227.5,76.5 L233.5,74 Z" fill="#FFFFFF" opacity="0.82"/>
+</svg>
